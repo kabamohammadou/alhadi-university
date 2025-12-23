@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>جامعة الهادي العالمية</title>
+<style>
+body { font-family: Arial, sans-serif; direction: rtl; text-align: right; margin: 20px; }
+nav a { margin: 0 10px; text-decoration: none; }
+header, footer { background-color: #f0f0f0; padding: 10px; }
+.language { float: left; }
+</style>
+</head>
+<body>
+<header>
+<h1>جامعة الهادي العالمية للعلوم الشرعية واللغة العربية</h1>
+<div class="language">
+<a href="index-fr.html">FR</a>
+</div>
+<nav>
+<a href="index.html">الرئيسية</a> |
+<a href="about.html">عن الجامعة</a> |
+<a href="faculties.html">الكليات والبرامج</a> |
+<a href="admissions.html">القبول والتسجيل</a> |
+<a href="news.html">الأخبار والفعاليات</a> |
+<a href="contact.html">تواصل معنا</a>
+</nav>
+</header>
+<main>
+<h2>مرحبا بكم في جامعة الهادي العالمية</h2>
+<p>جامعة إلكترونية عالمية تقدم برامج أكاديمية متخصصة في العلوم الشرعية واللغة العربية لجميع الطلاب حول العالم.</p>
+</main>
+<footer>
+<p>© 2025 جامعة الهادي العالمية</p>
+</footer>
+</body>
+</html>
